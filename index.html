@@ -2,221 +2,233 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Perfume Zone</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Perfume Zone</title>
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@600;700&family=Poppins:wght@300;400;600&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="images/logo.png.jpg" type="image/x-icon">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@600;700&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/logo.png.jpg" type="image/x-icon">
 </head>
 
 <body>
 
-    <header class="site-header">
-        <nav class="nav">
-            <a class="brand" href="#">Perfume Zone</a>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="index.html">Perfume Zone</a>
 
-            <ul class="nav-links" role="menu">
-                <li><a href="#">Home</a></li>
-                <li id="Cart">Cart</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a class="login-btn" href="login.html">Login</a></li>
-            </ul>
-        </nav>
-    </header>
+      <ul class="nav-links" role="menu">
+        <li><a href="index.html">Home</a></li>
+        <li id="Cart" class="cart-btn">Cart <span id="cart-count">0</span></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li id="loginState"></li>
+      </ul>
+    </nav>
+  </header>
 
-    <section class="search">
-        <input type="search" placeholder="Search perfumes, flavour or brands..." aria-label="Search">
-    </section>
+  <section class="search">
+    <input id="searchBox" type="search" placeholder="Search perfumes, flavour or brands..." aria-label="Search">
+  </section>
 
-    <main id="products" class="products-grid">
-        <!-- 1 -->
-        <article class="card">
-            <img src="images/pic1.jpg" alt="Rose Essence">
-            <h3>Rose Essence</h3>
-            <div class="stars">★★★★☆</div>
-            <div class="price">₹799</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+  <main id="products" class="products-grid">
 
-        <!-- 2 -->
-        <article class="card">
-            <img src="images/pic2.jpg" alt="Luxury Bloom">
-            <h3>Luxury Bloom</h3>
-            <div class="stars">★★★★☆</div>
-            <div class="price">₹999</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+    <!-- 1..4 shown by default -->
+    <article class="card">
+      <a href="detail-rose.html">
+        <img src="images/pic1.jpg" alt="Rose Essence">
+      </a>
+      <h3><a href="detail-rose.html" style="text-decoration:none;color:inherit;">Rose Essence</a></h3>
+      <div class="stars">★★★★☆</div>
+      <div class="price">₹799</div>
+      <div class="card-actions">
+        <button class="btn btn-cart">Add to Cart</button>
+        <button class="btn btn-buy">Buy Now</button>
+      </div>
+    </article>
 
-        <!-- 3 -->
-        <article class="card">
-            <img src="images/pic3.jpg" alt="Midnight Magic">
-            <h3>Midnight Magic</h3>
-            <div class="stars">★★★★★</div>
-            <div class="price">₹1199</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
 
-        <!-- 4 -->
-        <article class="card">
-            <img src="images/pic4.jpg" alt="Royal Oud">
-            <h3>Royal Oud</h3>
-            <div class="stars">★★★★☆</div>
-            <div class="price">₹1499</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+    <article class="card"><img src="images/pic2.jpg" alt="Luxury Bloom">
+      <h3>Luxury Bloom</h3>
+      <div class="stars">★★★★☆</div>
+      <div class="price">₹999</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
 
-        <!-- 5 -->
-        <article class="card">
-            <img src="images/pic5.jpg" alt="Charm Blossom">
-            <h3>Charm Blossom</h3>
-            <div class="stars">★★★☆☆</div>
-            <div class="price">₹899</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+    <article class="card"><img src="images/pic3.jpg" alt="Midnight Magic">
+      <h3>Midnight Magic</h3>
+      <div class="stars">★★★★★</div>
+      <div class="price">₹1199</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
 
-        <!-- 6 -->
-        <article class="card">
-            <img src="images/pic6.jpg" alt="Crystal Fresh">
-            <h3>Crystal Fresh</h3>
-            <div class="stars">★★★★☆</div>
-            <div class="price">₹1099</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+    <article class="card"><img src="images/pic4.jpg" alt="Royal Oud">
+      <h3>Royal Oud</h3>
+      <div class="stars">★★★★☆</div>
+      <div class="price">₹1499</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
 
-        <!-- 7 -->
-        <article class="card">
-            <img src="images/pic7.jpg" alt="Sweet Delight">
-            <h3>Sweet Delight</h3>
-            <div class="stars">★★★★☆</div>
-            <div class="price">₹999</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+    <!-- 5..12 are "extra" — same grid, hidden by default -->
+    <article class="card extra hidden"><img src="images/pic5.jpg" alt="Charm Blossom">
+      <h3>Charm Blossom</h3>
+      <div class="stars">★★★☆☆</div>
+      <div class="price">₹899</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
 
-        <!-- 8 -->
-        <article class="card">
-            <img src="images/pic8.jpg" alt="Spicy Noir">
-            <h3>Spicy Noir</h3>
-            <div class="stars">★★★★☆</div>
-            <div class="price">₹1299</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+    <article class="card extra hidden"><img src="images/pic6.jpg" alt="Crystal Fresh">
+      <h3>Crystal Fresh</h3>
+      <div class="stars">★★★★☆</div>
+      <div class="price">₹1099</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
 
-        <!-- 9 -->
-        <article class="card">
-            <img src="images/pic9.jpg" alt="Dreamy Mist">
-            <h3>Dreamy Mist</h3>
-            <div class="stars">★★★☆☆</div>
-            <div class="price">₹699</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+    <article class="card extra hidden"><img src="images/pic7.jpg" alt="Sweet Delight">
+      <h3>Sweet Delight</h3>
+      <div class="stars">★★★★☆</div>
+      <div class="price">₹999</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
 
-        <!-- 10 -->
-        <article class="card">
-            <img src="images/pic10.jpg" alt="Gold Aura">
-            <h3>Gold Aura</h3>
-            <div class="stars">★★★★★</div>
-            <div class="price">₹1599</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+    <article class="card extra hidden"><img src="images/pic8.jpg" alt="Spicy Noir">
+      <h3>Spicy Noir</h3>
+      <div class="stars">★★★★☆</div>
+      <div class="price">₹1299</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
 
-        <!-- 11 -->
-        <article class="card">
-            <img src="images/pic11.jpg" alt="Velvet Rose">
-            <h3>Velvet Rose</h3>
-            <div class="stars">★★★★☆</div>
-            <div class="price">₹899</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+    <article class="card extra hidden"><img src="images/pic9.jpg" alt="Dreamy Mist">
+      <h3>Dreamy Mist</h3>
+      <div class="stars">★★★☆☆</div>
+      <div class="price">₹699</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
 
-        <!-- 12 -->
-        <article class="card">
-            <img src="images/pic12.jpg" alt="Silver Breeze">
-            <h3>Silver Breeze</h3>
-            <div class="stars">★★★★☆</div>
-            <div class="price">₹1299</div>
-            <div class="card-actions">
-                <button class="btn btn-cart">Add to Cart</button>
-                <button class="btn btn-buy">Buy Now</button>
-            </div>
-        </article>
+    <article class="card extra hidden"><img src="images/pic10.jpg" alt="Gold Aura">
+      <h3>Gold Aura</h3>
+      <div class="stars">★★★★★</div>
+      <div class="price">₹1599</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
 
-    </main>
+    <article class="card extra hidden"><img src="images/pic11.jpg" alt="Velvet Rose">
+      <h3>Velvet Rose</h3>
+      <div class="stars">★★★★☆</div>
+      <div class="price">₹899</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
 
-    <!-- View More -->
-    <div class="more-wrap">
-        <button class="view-more">View More Products</button>
+    <article class="card extra hidden"><img src="images/pic12.jpg" alt="Silver Breeze">
+      <h3>Silver Breeze</h3>
+      <div class="stars">★★★★☆</div>
+      <div class="price">₹1299</div>
+      <div class="card-actions"><button class="btn btn-cart">Add to Cart</button><button class="btn btn-buy">Buy
+          Now</button></div>
+    </article>
+  </main>
+
+
+  <div class="more-wrap">
+    <button id="toggleMoreBtn" class="view-more">View More Products</button>
+  </div>
+
+  <section id="about" class="about">
+    <div class="about-inner">
+      <h2>About Perfume Zone</h2>
+      <p>Perfume Zone curates premium fragrances with a focus on craftsmanship,
+        signature notes and long-lasting quality. We handpick each scent to reflect elegance and personality.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <form id="contactForm" class="contact-box" novalidate>
+      <h2>Contact Us</h2>
+      <label for="cname">Name</label>
+      <input id="cname" type="text" placeholder="Your name" required>
+
+      <label for="cemail">Email</label>
+      <input id="cemail" type="email" placeholder="you@example.com" required>
+
+      <label for="cmessage">Message</label>
+      <textarea id="cmessage" rows="6" placeholder="How can we help?" required></textarea>
+
+      <button class="contact-submit" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3><button id="close-cart" class="close-cart">✖</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer"><strong>Total: ₹<span id="cart-total">0</span></strong><button class="checkout-btn"
+        onclick="window.location.href='checkout.html'">Checkout</button></div>
+  </div>
+
+  <div id="cart-overlay" class="cart-overlay"></div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3 class="footer-logo">Perfume Zone</h3>
+        <p>
+          Perfume Zone brings you exquisite fragrances that blend passion, purity, and luxury.
+          We aim to make every scent a memorable experience.
+        </p>
+
+      </div>
+
+      <div class="footer-column">
+        <h4>Contact Us</h4>
+        <p>
+          Perfume Zone HQ,<br>
+          12 Aroma Avenue, Fragrance Park,<br>
+          Chennai - 600 100, India
+        </p>
+        <p>
+          2025 Essence Tower,<br>
+          Rose Street, Houston, Texas, USA
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Useful Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <p>WhatsApp: +91 7548885838</p>
+          <p>Email: contact@perfumezone.com</p>
+        </ul>
+      </div>
     </div>
 
-    <!-- About -->
-    <section id="about" class="about">
-        <div class="about-inner">
-            <h2>About Perfume Zone</h2>
-            <p style="color: rgb(72, 77, 77);">Perfume Zone curates premium fragrances with a focus on craftsmanship,
-                signature notes and long-lasting
-                quality. We handpick each scent to reflect elegance and personality.</p>
-        </div>
-    </section>
+    <div class="footer-bottom">
+      <p>© 2025 Perfume Zone. All rights reserved.</p>
+    </div>
+  </footer>
 
-    <!-- Contact -->
-    <section id="contact" class="contact">
-        <form class="contact-box" novalidate>
-            <h2>Contact Us</h2>
-            <label for="cname">Name</label>
-            <input id="cname" type="text" placeholder="Your name" required>
 
-            <label for="cemail">Email</label>
-            <input id="cemail" type="email" placeholder="you@example.com" required>
 
-            <label for="cmessage">Message</label>
-            <textarea id="cmessage" rows="6" placeholder="How can we help?" required></textarea>
+  <div id="toast-container" aria-live="polite"></div>
+  <!-- Scroll to Top Button -->
+  <button id="scrollTopBtn" title="Go to top">↑</button>
 
-            <button class="contact-submit" type="submit">Send Message</button>
-        </form>
-    </section>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div>© 2025 Perfume Zone</div>
-    </footer>
+  <script src="script.js"></script>
+  <script src="login.js"></script>
 
 </body>
 

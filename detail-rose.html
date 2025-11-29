@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rose Essence — Perfume Zone</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@600;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav">
+            <a class="brand" href="index.html">Perfume Zone</a>
+
+        </nav>
+    </header>
+<!-- Breadcrumbs -->
+<nav class="breadcrumbs">
+  <a href="index.html">Home</a>
+  <span>›</span>
+  <span>Rose Essence</span>
+</nav>
+
+    <main style="padding:40px 6%; max-width:1000px; margin:0 auto;">
+        <div style="display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;">
+            <img src="images/pic1.jpg" alt="Rose Essence"
+                style="width:380px;max-width:100%;border-radius:12px;object-fit:cover;box-shadow:0 12px 30px rgba(0,0,0,0.06)">
+
+            <div style="flex:1;min-width:260px">
+                <h1 style="font-family:'Montserrat',sans-serif;margin-top:0">Rose Essence</h1>
+                <div style="color:var(--accent);font-weight:800;font-size:20px;margin:6px 0">₹799</div>
+                <div style="color:var(--muted);margin:8px 0">★★★★☆ &nbsp; • &nbsp; 50ml • Eau de Parfum</div>
+
+                <p style="color: #444;line-height:1.6">
+                    Rose Essence is a refined floral fragrance built around a luxurious Turkish rose accord,
+                    blended with warm amber, a whisper of saffron and a soft vanilla base for long lasting warmth.
+                    Perfect for evening wear or special occasions.
+                </p>
+
+                <ul style="color:var(--muted);margin-top:12px">
+                    <li>Top notes: Bergamot, Lemon</li>
+                    <li>Heart notes: Turkish Rose, Saffron</li>
+                    <li>Base notes: Amber, Vanilla</li>
+                </ul>
+
+                <div style="display:flex;gap:12px;margin-top:18px;flex-wrap:wrap">
+                    <button id="buyNow" class="btn btn-buy" style="padding:12px 20px">Buy Now</button>
+                    <button id="addCart" class="btn btn-cart" style="padding:12px 20px">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <section style="margin-top:32px">
+            <h3 style="margin-bottom:8px">More from the collection</h3>
+            <div class="products-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:18px;">
+                <!-- small samples of other products -->
+                <article class="card"><img src="images/pic2.jpg" alt="Luxury Bloom">
+                    <h3>Luxury Bloom</h3>
+                    <div class="price">₹999</div>
+                </article>
+                <article class="card"><img src="images/pic3.jpg" alt="Midnight Magic">
+                    <h3>Midnight Magic</h3>
+                    <div class="price">₹1199</div>
+                </article>
+                <article class="card"><img src="images/pic4.jpg" alt="Royal Oud">
+                    <h3>Royal Oud</h3>
+                    <div class="price">₹1499</div>
+                </article>
+                <article class="card"><img src="images/pic5.jpg" alt="Charm Blossom">
+                    <h3>Charm Blossom</h3>
+                    <div class="price">₹899</div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">© 2025 Perfume Zone. All rights reserved.</footer>
+
+    <div id="toast-container" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+    <script src="detail-rose.js"></script>
+</body>
+
+</html>
